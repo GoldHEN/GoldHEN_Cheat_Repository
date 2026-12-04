@@ -327,6 +327,7 @@ SLUS21731_01.00.json=CT Special Forces
 CUSA18374_01.10.json=SWORD ART ONLINE Alicization Lycoris
 SCES01762_01.00.json=R-Type Delta
 SLPM62729_01.00.json=Akumajou Dracula
+CUSA00069_01.01.json=Rayman Legends
 CUSA01519_01.00.json=LEGO® Jurassic World™
 CUSA03694_01.11.json=GRAVITY RUSH™ 2
 SLUS20850_01.00.json=Blowout
