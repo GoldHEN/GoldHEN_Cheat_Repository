@@ -1,0 +1,68 @@
+{
+  "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4",
+  "id": "CUSA06210",
+  "version": "01.05",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "P1 Health",
+      "type": "checkbox",
+      "description": "Unlimited health for Player 1. Support characters are not protected.",
+      "memory": [
+        {
+          "type": "bytes",
+          "offset": "20BC840",
+          "on": "0F86B88D86FE4C8B1DEB693D004D85DB74184D8B5B284C391A750F837A20007509C5F828C2E9828D86FEC5EA5CC0E9798D86FE",
+          "off": "0F86B88D86FE4C8B1DEB693D004D85DB74184D8B5B284C391A750F837A20007509C5F828C2E9828D86FEC5EA5CC0E9798D86FE"
+        },
+        {
+          "type": "bytes",
+          "offset": "9255E6",
+          "on": "E95572790190",
+          "off": "7616C5EA5CC0"
+        }
+      ]
+    },
+    {
+      "name": "P1 Chakra",
+      "type": "checkbox",
+      "description": "Unlimited chakra for Player 1.",
+      "memory": [
+        {
+          "type": "bytes",
+          "offset": "20BC880",
+          "on": "0F86789486FE4C8B1DAB693D004D85DB74184D8B5B284C391A750F837A20007509C5F828C2E9429486FEC5EA5CC0E9399486FE",
+          "off": "0F86789486FE4C8B1DAB693D004D85DB74184D8B5B284C391A750F837A20007509C5F828C2E9429486FEC5EA5CC0E9399486FE"
+        },
+        {
+          "type": "bytes",
+          "offset": "925CE6",
+          "on": "E9956B790190",
+          "off": "7616C5EA5CC0"
+        }
+      ]
+    },
+    {
+      "name": "Max Ryo",
+      "type": "checkbox",
+      "description": "Sets Ryo to 9,999,999 after a supported transaction.",
+      "memory": [
+        {
+          "type": "bytes",
+          "offset": "53B7E7",
+          "on": "90909090",
+          "off": "440F4EC2"
+        },
+        {
+          "type": "bytes",
+          "offset": "AD4307",
+          "on": "90909090",
+          "off": "440F4EC2"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "idk_jay (GitHub: idk-jayyy)"
+  ]
+}
