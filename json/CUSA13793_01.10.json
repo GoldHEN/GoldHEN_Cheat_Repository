@@ -7,7 +7,7 @@
     {
       "name": "Health Protection",
       "type": "checkbox",
-      "description": "Prevents health loss for characters using the matching health setting. Enemies using the same setting are also affected.",
+      "description": "Prevents health loss for characters using the matching health setting. Some Enemies might also be affected.",
       "memory": [
         {
           "type": "bytes",
