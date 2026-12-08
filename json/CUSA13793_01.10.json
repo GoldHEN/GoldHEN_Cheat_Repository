@@ -1,0 +1,186 @@
+{
+  "name": "LEGO Star Wars: The Skywalker Saga",
+  "id": "CUSA13793",
+  "version": "01.10",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Health Protection",
+      "type": "checkbox",
+      "description": "Prevents health loss for characters using the matching health setting. Enemies using the same setting are also affected.",
+      "memory": [
+        {
+          "type": "bytes",
+          "offset": "7487E00",
+          "on": "9C50498B8424280500004885C07418488138D8F2A607750FC5F82ECB7A097307589DE9D45188F9589DC4C17A119C2474050000E9EC4288F9",
+          "off": "9C50498B8424280500004885C07418488138D8F2A607750FC5F82ECB7A097307589DE9D45188F9589DC4C17A119C2474050000E9EC4288F9"
+        },
+        {
+          "type": "bytes",
+          "offset": "D0C11A",
+          "on": "E9E1BC77069090909090",
+          "off": "C4C17A119C2474050000"
+        }
+      ]
+    },
+    {
+      "name": "Studs Multiplier x2",
+      "type": "checkbox",
+      "description": "Doubles the Studs you collect. Can be combined with the other multiplier options.",
+      "memory": [
+        {
+          "type": "bytes",
+          "offset": "7487C00",
+          "on": "89C04C0FAFF09C803DF20000000074044D6BF602803DE60000000074044D6BF604803DDA0000000074044D6BF606803DCE0000000074044D6BF608803DC20000000074044D6BF60A9DE94F79FCFD",
+          "off": "89C04C0FAFF09C803DF20000000074044D6BF602803DE60000000074044D6BF604803DDA0000000074044D6BF606803DCE0000000074044D6BF608803DC20000000074044D6BF60A9DE94F79FCFD"
+        },
+        {
+          "type": "bytes",
+          "offset": "544F597",
+          "on": "E96486030290",
+          "off": "E96486030290"
+        },
+        {
+          "type": "bytes",
+          "offset": "7487D00",
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Studs Multiplier x4",
+      "type": "checkbox",
+      "description": "Multiplies the Studs you collect by 4. Can be combined with the other multiplier options.",
+      "memory": [
+        {
+          "type": "bytes",
+          "offset": "7487C00",
+          "on": "89C04C0FAFF09C803DF20000000074044D6BF602803DE60000000074044D6BF604803DDA0000000074044D6BF606803DCE0000000074044D6BF608803DC20000000074044D6BF60A9DE94F79FCFD",
+          "off": "89C04C0FAFF09C803DF20000000074044D6BF602803DE60000000074044D6BF604803DDA0000000074044D6BF606803DCE0000000074044D6BF608803DC20000000074044D6BF60A9DE94F79FCFD"
+        },
+        {
+          "type": "bytes",
+          "offset": "544F597",
+          "on": "E96486030290",
+          "off": "E96486030290"
+        },
+        {
+          "type": "bytes",
+          "offset": "7487D01",
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Studs Multiplier x6",
+      "type": "checkbox",
+      "description": "Multiplies the Studs you collect by 6. Can be combined with the other multiplier options.",
+      "memory": [
+        {
+          "type": "bytes",
+          "offset": "7487C00",
+          "on": "89C04C0FAFF09C803DF20000000074044D6BF602803DE60000000074044D6BF604803DDA0000000074044D6BF606803DCE0000000074044D6BF608803DC20000000074044D6BF60A9DE94F79FCFD",
+          "off": "89C04C0FAFF09C803DF20000000074044D6BF602803DE60000000074044D6BF604803DDA0000000074044D6BF606803DCE0000000074044D6BF608803DC20000000074044D6BF60A9DE94F79FCFD"
+        },
+        {
+          "type": "bytes",
+          "offset": "544F597",
+          "on": "E96486030290",
+          "off": "E96486030290"
+        },
+        {
+          "type": "bytes",
+          "offset": "7487D02",
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Studs Multiplier x8",
+      "type": "checkbox",
+      "description": "Multiplies the Studs you collect by 8. Can be combined with the other multiplier options.",
+      "memory": [
+        {
+          "type": "bytes",
+          "offset": "7487C00",
+          "on": "89C04C0FAFF09C803DF20000000074044D6BF602803DE60000000074044D6BF604803DDA0000000074044D6BF606803DCE0000000074044D6BF608803DC20000000074044D6BF60A9DE94F79FCFD",
+          "off": "89C04C0FAFF09C803DF20000000074044D6BF602803DE60000000074044D6BF604803DDA0000000074044D6BF606803DCE0000000074044D6BF608803DC20000000074044D6BF60A9DE94F79FCFD"
+        },
+        {
+          "type": "bytes",
+          "offset": "544F597",
+          "on": "E96486030290",
+          "off": "E96486030290"
+        },
+        {
+          "type": "bytes",
+          "offset": "7487D03",
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Studs Multiplier x10",
+      "type": "checkbox",
+      "description": "Multiplies the Studs you collect by 10. Can be combined with the other multiplier options.",
+      "memory": [
+        {
+          "type": "bytes",
+          "offset": "7487C00",
+          "on": "89C04C0FAFF09C803DF20000000074044D6BF602803DE60000000074044D6BF604803DDA0000000074044D6BF606803DCE0000000074044D6BF608803DC20000000074044D6BF60A9DE94F79FCFD",
+          "off": "89C04C0FAFF09C803DF20000000074044D6BF602803DE60000000074044D6BF604803DDA0000000074044D6BF606803DCE0000000074044D6BF608803DC20000000074044D6BF60A9DE94F79FCFD"
+        },
+        {
+          "type": "bytes",
+          "offset": "544F597",
+          "on": "E96486030290",
+          "off": "E96486030290"
+        },
+        {
+          "type": "bytes",
+          "offset": "7487D04",
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Free Class Kyber Upgrades",
+      "type": "checkbox",
+      "description": "Removes the Kyber cost and requirement checks for class upgrades, such as Jedi and Hero. General upgrades are not affected.",
+      "memory": [
+        {
+          "type": "bytes",
+          "offset": "319B2C3",
+          "on": "9090909090",
+          "off": "E8489F44FD"
+        },
+        {
+          "type": "bytes",
+          "offset": "319AD58",
+          "on": "B30190",
+          "off": "0F9DC3"
+        },
+        {
+          "type": "bytes",
+          "offset": "319C179",
+          "on": "B30190",
+          "off": "0F9DC3"
+        },
+        {
+          "type": "bytes",
+          "offset": "319DC3D",
+          "on": "C68574FFFFFF01",
+          "off": "0F9D8574FFFFFF"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "idk_jay (GitHub: idk-jayyy)"
+  ]
+}
