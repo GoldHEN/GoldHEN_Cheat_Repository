@@ -1,0 +1,73 @@
+{
+  "name": "A.O.T. Wings of Freedom",
+  "id": "CUSA03662",
+  "version": "01.01",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Infinite Regiment Funds (999,999)",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "2B0A6F1FC",
+          "on": "3F420F00",
+          "off": "3F420F00"
+        }
+      ]
+    },
+    {
+      "name": "Max Supply Orders (999, all types)",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "2B0AA5BB8",
+          "on": "E7030000",
+          "off": "E7030000"
+        },
+        {
+          "offset": "2B0AA5BE8",
+          "on": "E7030000",
+          "off": "E7030000"
+        },
+        {
+          "offset": "2B0AA5C18",
+          "on": "E7030000",
+          "off": "E7030000"
+        },
+        {
+          "offset": "2B0AA5C48",
+          "on": "E7030000",
+          "off": "E7030000"
+        },
+        {
+          "offset": "2B0AA5C78",
+          "on": "E7030000",
+          "off": "E7030000"
+        },
+        {
+          "offset": "2B0AA5CA8",
+          "on": "E7030000",
+          "off": "E7030000"
+        },
+        {
+          "offset": "2B0AA5CD8",
+          "on": "E7030000",
+          "off": "E7030000"
+        },
+        {
+          "offset": "2B0AA5D08",
+          "on": "E7030000",
+          "off": "E7030000"
+        },
+        {
+          "offset": "2B0AA5D38",
+          "on": "E7030000",
+          "off": "E7030000"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Proera"
+  ]
+}
