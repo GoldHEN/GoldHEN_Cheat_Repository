@@ -1,0 +1,70 @@
+{
+  "name": "Minecraft Dungeons",
+  "id": "CUSA18779",
+  "version": "01.29",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Infinite Arrows (Tested)",
+      "hint": "Confirmed working by Elton on this exact build, offline.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "F4800C",
+          "on": "909090",
+          "off": "4429F6"
+        }
+      ]
+    },
+    {
+      "name": "Emeralds 100000 minimum on gain (Experimental)",
+      "hint": "Collect emeralds with this enabled. Balance increases permanently; never lowers a higher balance. Offline, backup first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "85E1000",
+          "on": "418D541D009C514150488B0D8023A9004885C9741B8079080074154C8B014C3B00750D41B8A08601004439C2410F4CD04158599DE9730773F8",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "D117A7",
+          "on": "E954F88C07",
+          "off": "418D541D00"
+        }
+      ]
+    },
+    {
+      "name": "Gold 100000 minimum on gain (Experimental)",
+      "hint": "Earn or collect gold with this enabled. Balance increases permanently; never lowers a higher balance. Offline, backup first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "85E1100",
+          "on": "4C89FF4889C69C514150488B0D8722A9004885C9741B8079080074154C8B014C3B00750D41B8A08601004439C2410F4CD04158599DE9780673F8",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "D117AC",
+          "on": "E94FF98C0790",
+          "off": "4C89FF4889C6"
+        }
+      ]
+    },
+    {
+      "name": "XP x8 on gain (Experimental)",
+      "hint": "Earn XP to gain eight times normal pending XP. Progress is saved. Offline, backup first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "CDFBAE",
+          "on": "8D04D8",
+          "off": "4801D8"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Nox (experimental adaptation)",
+    "DeathRGH / TylerMods+Saso_9.00 (reference)"
+  ]
+}
