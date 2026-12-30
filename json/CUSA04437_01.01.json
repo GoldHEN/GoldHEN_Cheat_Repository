@@ -369,6 +369,7 @@
     },
     {
       "name": "Special Move - R1",
+      "description": "Works only with Excella, Rebecca, Barry and Josh",
       "type": "checkbox",
       "memory": [
         {
@@ -633,6 +634,33 @@
           "offset": "752B9D",
           "on": "9090",
           "off": "7452"
+        }
+      ]
+    },
+    {
+      "name": "Circle Button - Random Speech",
+      "description": "A quick tap of circle says a random line. Hold circle + direction works as normal",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F1F18",
+          "on": "488B83983E00004885C0744F83B8A0070000007546488BBB40360000807F1D00753983BBF03E0000007530488B0D36263D004885C97424F681C07D050003751B488B89B07D05004885C9740F83796401740980B998050000007405E97F8543FFC680D903000000C783243F000000000000E8B20C56FF80BB6036000000740C81BB643600000000803F7C254883EC5048895C24300FB6B3DD3E0000488B3D5EFF2400E8C1C2F3FEE8250000004883C450488B55084883EA17",
+          "off": "488B83983E00004885C0744F83B8A0070000007546488BBB40360000807F1D00753983BBF03E0000007530488B0D36263D004885C97424F681C07D050003751B488B89B07D05004885C9740F83796401740980B998050000007405E97F8543FFC680D903000000C783243F000000000000E8B20C56FF80BB6036000000740C81BB643600000000803F7C254883EC5048895C24300FB6B3DD3E0000488B3D5EFF2400E8C1C2F3FEE8250000004883C450488B55084883EA17"
+        },
+        {
+          "offset": "11F1FD0",
+          "on": "807AFE74740348FFCA480FBE42FF4801D048894508585B5DC3554889E5415741564155415453504889DF488D5C24404989C64531FF41BC29000000488B07FF50288B4034663D01047502B4080FB6C483F80877584C8D2D590000008D04404D8D6C8500488B7B300FB687DC3E000083E0034C8D05009F3D004901C0BEC8000000FFCE7828488D3DF59E3C00E8307A64FFB95A000000F7E1410FA3550073E283C20A41381074DA4188104189D4E901CB58FFCCCCCC7EA301F0",
+          "off": "807AFE74740348FFCA480FBE42FF4801D048894508585B5DC3554889E5415741564155415453504889DF488D5C24404989C64531FF41BC29000000488B07FF50288B4034663D01047502B4080FB6C483F80877584C8D2D590000008D04404D8D6C8500488B7B300FB687DC3E000083E0034C8D05009F3D004901C0BEC8000000FFCE7828488D3DF59E3C00E8307A64FFB95A000000F7E1410FA3550073E283C20A41381074DA4188104189D4E901CB58FFCCCCCC7EA301F0"
+        },
+        {
+          "offset": "11F2088",
+          "on": "FF1F771D20000A035DFB8368DE0F7F3B83001000BBD392D8FF1F771700010800F7EDA138FF1F77CF0000100073000000861F0001000000009AE217FB9EFF771EA0020000E9B2457EDEBFF71F20000800FE2505FD9F7FF71E28000000F770015FDFDFF71F20200000",
+          "off": "FF1F771D20000A035DFB8368DE0F7F3B83001000BBD392D8FF1F771700010800F7EDA138FF1F77CF0000100073000000861F0001000000009AE217FB9EFF771EA0020000E9B2457EDEBFF71F20000800FE2505FD9F7FF71E28000000F770015FDFDFF71F20200000"
+        },
+        {
+          "offset": "62A4F0",
+          "on": "E9237ABC006690",
+          "off": "488B83983E0000"
         }
       ]
     },
@@ -1713,6 +1741,138 @@
       ]
     },
     {
+      "name": "Player 1 = Chris S.T.A.R.S.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2800",
+          "on": "06000080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 1 = Chris Safari",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2800",
+          "on": "05000080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 1 = Chris Warrior",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2800",
+          "on": "07000080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 1 = Chris Heavy Metal",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2800",
+          "on": "09000080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 1 = Sheva BSAA",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2800",
+          "on": "00010080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 1 = Sheva Tribal",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2800",
+          "on": "05010080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 1 = Sheva Clubbin",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2800",
+          "on": "06010080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 1 = Sheva Business",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2800",
+          "on": "07010080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 1 = Sheva Fairy Tale",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2800",
+          "on": "08010080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 1 = Chris BSAA",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2800",
+          "on": "00000080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 1 = Chris Lost in Nightmares",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2800",
+          "on": "08000080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 1 = Jill Desperate Escape",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2800",
+          "on": "02020080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
       "name": "Player 2 = Josh BSAA",
       "type": "checkbox",
       "memory": [
@@ -1818,6 +1978,138 @@
         {
           "offset": "11F2804",
           "on": "00860080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 2 = Chris S.T.A.R.S.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2804",
+          "on": "06000080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 2 = Chris Safari",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2804",
+          "on": "05000080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 2 = Chris Warrior",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2804",
+          "on": "07000080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 2 = Chris Heavy Metal",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2804",
+          "on": "09000080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 2 = Sheva BSAA",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2804",
+          "on": "00010080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 2 = Sheva Tribal",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2804",
+          "on": "05010080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 2 = Sheva Clubbin",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2804",
+          "on": "06010080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 2 = Sheva Business",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2804",
+          "on": "07010080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 2 = Sheva Fairy Tale",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2804",
+          "on": "08010080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 2 = Chris BSAA",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2804",
+          "on": "00000080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 2 = Chris Lost in Nightmares",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2804",
+          "on": "08000080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 2 = Jill Desperate Escape",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2804",
+          "on": "02020080",
           "off": "00000000"
         }
       ]
@@ -2032,6 +2324,39 @@
       ]
     },
     {
+      "name": "Player 3 = Chris BSAA",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2808",
+          "on": "00000080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 3 = Chris Lost in Nightmares",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2808",
+          "on": "08000080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 3 = Jill Desperate Escape",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F2808",
+          "on": "02020080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
       "name": "Player 4 = Josh BSAA",
       "type": "checkbox",
       "memory": [
@@ -2236,6 +2561,39 @@
         {
           "offset": "11F280C",
           "on": "08010080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 4 = Chris BSAA",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F280C",
+          "on": "00000080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 4 = Chris Lost in Nightmares",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F280C",
+          "on": "08000080",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "Player 4 = Jill Desperate Escape",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11F280C",
+          "on": "02020080",
           "off": "00000000"
         }
       ]
