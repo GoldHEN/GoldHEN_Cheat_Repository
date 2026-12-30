@@ -1,0 +1,600 @@
+{
+  "name": "Biohazard Outbreak File #2 (Japan)",
+  "id": "SLPM65692",
+  "version": "01.00",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Friendly Fire",
+      "description": "Enable friendly fire in offline scenario mode. Disable other mode cheats first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "8080091366",
+          "on": "02",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Ammo",
+      "description": "Unlimited ammunition. Disable other mode cheats first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "8080091366",
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Friendly Fire + Infinite Ammo",
+      "description": "Enable both features together. Disable other mode cheats first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "8080091366",
+          "on": "03",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "01. Wild Things - Hunting Rifle",
+      "description": "Very Hard only. Use at the start with slot 2 empty and the rifle still unclaimed. Adds 2 rounds. Keep rifle in slot 2. Unequip and disable before leaving. Off clears slot 2 and empties the rifle.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "807FF97E70",
+          "on": "02",
+          "off": "00"
+        },
+        {
+          "offset": "808007C9C5",
+          "on": "0D",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "01. Wild Things - Hunting Rifle (Team x3)",
+      "description": "Very Hard only, start with P1/P2 slot 2 and P3 slot 3 empty. All 3 have distinct rifles with 2 rounds each. Do not combine with the single rifle option. Do not trade or move weapons; unequip and disable before leaving.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "807FF97E70",
+          "on": "02",
+          "off": "00"
+        },
+        {
+          "offset": "807FF97BFA",
+          "on": "0D",
+          "off": "00"
+        },
+        {
+          "offset": "807FF97C18",
+          "on": "02",
+          "off": "0F"
+        },
+        {
+          "offset": "807FF97C1F",
+          "on": "30",
+          "off": "2D"
+        },
+        {
+          "offset": "807FF98212",
+          "on": "0D",
+          "off": "00"
+        },
+        {
+          "offset": "807FF98230",
+          "on": "02",
+          "off": "0A"
+        },
+        {
+          "offset": "807FF98237",
+          "on": "30",
+          "off": "2D"
+        },
+        {
+          "offset": "808007C9C5",
+          "on": "0D",
+          "off": "00"
+        },
+        {
+          "offset": "808007DAC5",
+          "on": "03",
+          "off": "00"
+        },
+        {
+          "offset": "808007EBC6",
+          "on": "1D",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "02. Underbelly - Magnum Revolver",
+      "description": "Underbelly on Very Hard only. Start with slot 2 empty and the empty Handgun unclaimed. Converts it to a Magnum Revolver with 6 rounds. Keep it in slot 2. Unequip and disable before leaving. Off clears slot 2 and restores the empty Handgun.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "807FF97FF6",
+          "on": "04",
+          "off": "00"
+        },
+        {
+          "offset": "807FF9801B",
+          "on": "2F",
+          "off": "2D"
+        },
+        {
+          "offset": "807FF98014",
+          "on": "06",
+          "off": "00"
+        },
+        {
+          "offset": "808007C9C5",
+          "on": "14",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "02. Underbelly - Magnum Revolver (Team x3)",
+      "description": "Very Hard only, at start with all three slot 2 empty and original weapon records unclaimed. Each gets a distinct Magnum Revolver with 6 rounds. Do not combine with single option, trade, or move weapons. Unequip and disable before leaving.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "807FF97FF6",
+          "on": "04",
+          "off": "00"
+        },
+        {
+          "offset": "807FF98014",
+          "on": "06",
+          "off": "00"
+        },
+        {
+          "offset": "807FF9801B",
+          "on": "2F",
+          "off": "2D"
+        },
+        {
+          "offset": "807FF97C36",
+          "on": "04",
+          "off": "02"
+        },
+        {
+          "offset": "807FF97C54",
+          "on": "06",
+          "off": "00"
+        },
+        {
+          "offset": "807FF97C5B",
+          "on": "2F",
+          "off": "2E"
+        },
+        {
+          "offset": "807FF98302",
+          "on": "04",
+          "off": "08"
+        },
+        {
+          "offset": "807FF98320",
+          "on": "06",
+          "off": "00"
+        },
+        {
+          "offset": "807FF98327",
+          "on": "2F",
+          "off": "30"
+        },
+        {
+          "offset": "808007C9C5",
+          "on": "14",
+          "off": "00"
+        },
+        {
+          "offset": "808007DAC5",
+          "on": "04",
+          "off": "00"
+        },
+        {
+          "offset": "808007EBC5",
+          "on": "21",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "03. Flashback - Magnum Handgun",
+      "description": "Very Hard only. White Magnum, invisible in hand. Changes the Handgun profile. Start with slot 2 empty before picking up weapons. Keep in slot 2. Unequip and disable before leaving. Off clears slot 2 and restores the Handgun.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "808035D546",
+          "on": "0404",
+          "off": "0101"
+        },
+        {
+          "offset": "807FF98032",
+          "on": "03",
+          "off": "00"
+        },
+        {
+          "offset": "807FF98050",
+          "on": "06",
+          "off": "00"
+        },
+        {
+          "offset": "808007C9C5",
+          "on": "15",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "03. Flashback - Magnum Handgun (Team x3)",
+      "description": "Very Hard only. White Magnum, previously invisible in hand. Each gets a distinct 6-round weapon. Start with slot 2 empty for all three and the three source items unclaimed. Do not combine with single Magnum, trade, or move weapons. Unequip and disable before leaving.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "807FF98032",
+          "on": "03",
+          "off": "00"
+        },
+        {
+          "offset": "807FF98050",
+          "on": "06",
+          "off": "00"
+        },
+        {
+          "offset": "807FF97BBE",
+          "on": "03",
+          "off": "01"
+        },
+        {
+          "offset": "807FF97BDC",
+          "on": "06",
+          "off": "0D"
+        },
+        {
+          "offset": "807FF97BE3",
+          "on": "2D",
+          "off": "2E"
+        },
+        {
+          "offset": "807FF98866",
+          "on": "03",
+          "off": "01"
+        },
+        {
+          "offset": "807FF98884",
+          "on": "06",
+          "off": "00"
+        },
+        {
+          "offset": "807FF9888B",
+          "on": "2D",
+          "off": "2E"
+        },
+        {
+          "offset": "808035D546",
+          "on": "04",
+          "off": "01"
+        },
+        {
+          "offset": "808035D547",
+          "on": "04",
+          "off": "01"
+        },
+        {
+          "offset": "808007C9C5",
+          "on": "15",
+          "off": "00"
+        },
+        {
+          "offset": "808007DAC5",
+          "on": "02",
+          "off": "00"
+        },
+        {
+          "offset": "808007EBC5",
+          "on": "38",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "03. Flashback - Grenade Launcher (Flame)",
+      "description": "Very Hard only. 3 Flame Rounds. Start with slot 3 empty before picking up weapons. Keep in slot 3. Unequip and disable before leaving. Off clears slot 3 and restores the original empty pistol.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "807FF98E7E",
+          "on": "18",
+          "off": "01"
+        },
+        {
+          "offset": "807FF98EA3",
+          "on": "30",
+          "off": "2E"
+        },
+        {
+          "offset": "807FF98E9C",
+          "on": "03",
+          "off": "00"
+        },
+        {
+          "offset": "808007C9C6",
+          "on": "52",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "03. Flashback - Grenade Launcher (Flame) (Team x3)",
+      "description": "Very Hard only, start with slot 3 empty for all three and source records unclaimed. Each gets a distinct launcher with 3 Flame Rounds. May be combined with team Magnum only. Do not combine with single launcher, trade, or move weapons. Unequip and disable before leaving.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "807FF98E7E",
+          "on": "18",
+          "off": "01"
+        },
+        {
+          "offset": "807FF98E9C",
+          "on": "03",
+          "off": "00"
+        },
+        {
+          "offset": "807FF98EA3",
+          "on": "30",
+          "off": "2E"
+        },
+        {
+          "offset": "807FF9905E",
+          "on": "18",
+          "off": "0C"
+        },
+        {
+          "offset": "807FF9907C",
+          "on": "03",
+          "off": "00"
+        },
+        {
+          "offset": "807FF99083",
+          "on": "30",
+          "off": "2F"
+        },
+        {
+          "offset": "807FF98992",
+          "on": "18",
+          "off": "1C"
+        },
+        {
+          "offset": "807FF989B0",
+          "on": "03",
+          "off": "04"
+        },
+        {
+          "offset": "807FF989B7",
+          "on": "30",
+          "off": "31"
+        },
+        {
+          "offset": "808007C9C6",
+          "on": "52",
+          "off": "00"
+        },
+        {
+          "offset": "808007DAC6",
+          "on": "5A",
+          "off": "00"
+        },
+        {
+          "offset": "808007EBC6",
+          "on": "3D",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "04. Desperate Times - Magnum Handgun",
+      "description": "Very Hard only. Use at the start with slot 2 empty before anyone picks up the white Magnum. Starts with 3 rounds. Keep in slot 2. Unequip and disable before leaving. Off clears slot 2.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "808007C9C5",
+          "on": "5A",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "04. Desperate Times - Magnum Handgun (Team x3)",
+      "description": "Very Hard only, start with all three slot 2 empty and the three original weapon records unclaimed. Each gets a distinct white Magnum Handgun with 3 rounds. Do not combine with the single option, trade, or move weapons. Unequip and disable before leaving.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "807FF97CEA",
+          "on": "03",
+          "off": "00"
+        },
+        {
+          "offset": "807FF97D08",
+          "on": "03",
+          "off": "0F"
+        },
+        {
+          "offset": "807FF97D0F",
+          "on": "2E",
+          "off": "2D"
+        },
+        {
+          "offset": "807FF98ABE",
+          "on": "03",
+          "off": "05"
+        },
+        {
+          "offset": "807FF98ADC",
+          "on": "03",
+          "off": "0D"
+        },
+        {
+          "offset": "807FF98AE3",
+          "on": "2E",
+          "off": "2F"
+        },
+        {
+          "offset": "808007C9C5",
+          "on": "5A",
+          "off": "00"
+        },
+        {
+          "offset": "808007DAC5",
+          "on": "07",
+          "off": "00"
+        },
+        {
+          "offset": "808007EBC5",
+          "on": "42",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "05. End of the Road - Magnum Revolver",
+      "description": "Very Hard only. Start with slot 2 empty before anyone picks up the Magnum Revolver. Starts with 2 rounds. Keep in slot 2. Unequip and disable before leaving. Off clears slot 2.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "808007C9C5",
+          "on": "72",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "05. End of the Road - Magnum Revolver (Team x3)",
+      "description": "Very Hard only. Start with all three slot 2 empty and original source weapon records unclaimed. Each gets a distinct Magnum Revolver with 2 rounds. Do not combine with the single option, trade, or move weapons. Unequip and disable before leaving.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "807FF97CAE",
+          "on": "04",
+          "off": "00"
+        },
+        {
+          "offset": "807FF97CCC",
+          "on": "02",
+          "off": "00"
+        },
+        {
+          "offset": "807FF97CD3",
+          "on": "2E",
+          "off": "2D"
+        },
+        {
+          "offset": "807FF99B26",
+          "on": "04",
+          "off": "00"
+        },
+        {
+          "offset": "807FF99B44",
+          "on": "02",
+          "off": "0F"
+        },
+        {
+          "offset": "807FF99B4B",
+          "on": "2E",
+          "off": "2D"
+        },
+        {
+          "offset": "808007C9C5",
+          "on": "72",
+          "off": "00"
+        },
+        {
+          "offset": "808007DAC5",
+          "on": "06",
+          "off": "00"
+        },
+        {
+          "offset": "808007EBC5",
+          "on": "88",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "05. End of the Road - Rocket Launcher",
+      "description": "Very Hard only. Start with slot 3 empty before anyone picks up the Rocket Launcher. Starts with 1 rocket. Keep in slot 3. Unequip and disable before leaving. Off clears slot 3.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "808007C9C6",
+          "on": "75",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "05. End of the Road - Rocket Launcher (Team x3)",
+      "description": "Very Hard only. Start with all three slot 3 empty and the three original records unclaimed. Each gets a distinct Rocket Launcher with 1 rocket. May be combined with team Magnum. Do not combine with single rocket option, trade, or move weapons. Unequip and disable before leaving.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "807FF983B6",
+          "on": "14",
+          "off": "17"
+        },
+        {
+          "offset": "807FF983D4",
+          "on": "01",
+          "off": "00"
+        },
+        {
+          "offset": "807FF983DB",
+          "on": "32",
+          "off": "33"
+        },
+        {
+          "offset": "807FF999BE",
+          "on": "14",
+          "off": "0B"
+        },
+        {
+          "offset": "807FF999DC",
+          "on": "01",
+          "off": "07"
+        },
+        {
+          "offset": "807FF999E3",
+          "on": "32",
+          "off": "30"
+        },
+        {
+          "offset": "808007C9C6",
+          "on": "75",
+          "off": "00"
+        },
+        {
+          "offset": "808007DAC6",
+          "on": "24",
+          "off": "00"
+        },
+        {
+          "offset": "808007EBC6",
+          "on": "82",
+          "off": "00"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Hassan-605"
+  ]
+}

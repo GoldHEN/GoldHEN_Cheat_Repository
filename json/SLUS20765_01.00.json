@@ -1,0 +1,623 @@
+{
+  "name": "Resident Evil Outbreak (USA)",
+  "id": "SLUS20765",
+  "version": "01.00",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Friendly Fire",
+      "description": "Enable in Scenario mode. Turn off the other Game Mode cheats first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "80800BAE96",
+          "on": "0200",
+          "off": "0000"
+        }
+      ]
+    },
+    {
+      "name": "Infinity Mode",
+      "description": "Unlimited ammunition. Turn off the other Game Mode cheats first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "80800BAE96",
+          "on": "0100",
+          "off": "0000"
+        }
+      ]
+    },
+    {
+      "name": "Friendly Fire + Infinity",
+      "description": "Friendly Fire and unlimited ammunition together. Turn off the other Game Mode cheats first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "80800BAE96",
+          "on": "0300",
+          "off": "0000"
+        }
+      ]
+    },
+    {
+      "name": "01. Outbreak - Magnum Revolver",
+      "description": "Very Hard only. Use with slot 1 empty before anyone takes Handgun 23. Keep the revolver in slot 1. Unequip and disable before leaving. Off clears slot 1 and restores the Handgun with 10 rounds. Do not enable with the corresponding team weapon option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "807FFC5B9A",
+          "on": "04",
+          "off": "00"
+        },
+        {
+          "offset": "807FFC5BB8",
+          "on": "06",
+          "off": "0A"
+        },
+        {
+          "offset": "807FFC5BBF",
+          "on": "25",
+          "off": "24"
+        },
+        {
+          "offset": "80800A68B4",
+          "on": "17",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "01. Outbreak - Team Magnum x3 (Direct)",
+      "description": "Very Hard. Use ONCE at start with 2 partners. Slot 2 must be empty on all three. Do not combine with single Magnum or pick up the original guns. Off clears slot 2 for everyone. Only turn off with all three unequipped and back in slot 2.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "807FFC5B9A",
+          "on": "04",
+          "off": "00"
+        },
+        {
+          "offset": "807FFC5BB8",
+          "on": "06",
+          "off": "0A"
+        },
+        {
+          "offset": "807FFC5BBF",
+          "on": "25",
+          "off": "24"
+        },
+        {
+          "offset": "807FFC5D02",
+          "on": "04",
+          "off": "00"
+        },
+        {
+          "offset": "807FFC5D20",
+          "on": "06",
+          "off": "0F"
+        },
+        {
+          "offset": "807FFC5D27",
+          "on": "25",
+          "off": "24"
+        },
+        {
+          "offset": "807FFC604A",
+          "on": "04",
+          "off": "00"
+        },
+        {
+          "offset": "807FFC6068",
+          "on": "06",
+          "off": "0A"
+        },
+        {
+          "offset": "807FFC606F",
+          "on": "25",
+          "off": "24"
+        },
+        {
+          "offset": "80800A68B5",
+          "on": "17",
+          "off": "00"
+        },
+        {
+          "offset": "80800A7995",
+          "on": "1D",
+          "off": "00"
+        },
+        {
+          "offset": "80800A8A75",
+          "on": "2B",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "02. Below Freezing Point - Magnum Handgun",
+      "description": "Very Hard only. Start with slot 1 empty before anyone takes the Magnum. Keep it in slot 1. Unequip and disable before leaving. Off clears slot 1 and restores one round. Do not enable with the corresponding team weapon option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "807FFC60E0",
+          "on": "07",
+          "off": "01"
+        },
+        {
+          "offset": "80800A68B4",
+          "on": "2D",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "02. Below Freezing Point - Team White Magnum x3",
+      "description": "Very Hard only. Use once before anyone takes the original guns. Slot 2 must be empty for all three. Do not combine with single Magnum. Only disable when all three guns are unequipped and back in their assigned slots; OFF clears slot 2 for each player.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "807FFC60C2",
+          "on": "03",
+          "off": "03"
+        },
+        {
+          "offset": "807FFC60E0",
+          "on": "07",
+          "off": "01"
+        },
+        {
+          "offset": "807FFC60E7",
+          "on": "25",
+          "off": "25"
+        },
+        {
+          "offset": "807FFC5672",
+          "on": "03",
+          "off": "01"
+        },
+        {
+          "offset": "807FFC5690",
+          "on": "07",
+          "off": "0A"
+        },
+        {
+          "offset": "807FFC5697",
+          "on": "25",
+          "off": "24"
+        },
+        {
+          "offset": "807FFC5D7A",
+          "on": "03",
+          "off": "01"
+        },
+        {
+          "offset": "807FFC5D98",
+          "on": "07",
+          "off": "0A"
+        },
+        {
+          "offset": "807FFC5D9F",
+          "on": "25",
+          "off": "24"
+        },
+        {
+          "offset": "80800A68B5",
+          "on": "2D",
+          "off": "00"
+        },
+        {
+          "offset": "80800A7995",
+          "on": "01",
+          "off": "00"
+        },
+        {
+          "offset": "80800A8A75",
+          "on": "1F",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "03. The Hive - Submachine Gun",
+      "description": "Very Hard test. Start with slot 1 empty before anyone takes Handgun 2. No damage boost. Keep in slot 1. Unequip before disabling. Off clears slot 1 and restores Handgun 2 with 10 rounds. Do not enable with the corresponding team weapon option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "off": "00",
+          "on": "0A",
+          "offset": "807FFC56AE"
+        },
+        {
+          "off": "0A",
+          "on": "1E",
+          "offset": "807FFC56CC"
+        },
+        {
+          "offset": "807FFC56D3",
+          "on": "26",
+          "off": "24"
+        },
+        {
+          "off": "00",
+          "on": "02",
+          "offset": "80800A68B4"
+        }
+      ]
+    },
+    {
+      "name": "03. The Hive - Magnum Handgun",
+      "description": "Very Hard test. Affects standard Handguns too. Use before anyone takes Handgun 14. Keep slot 2 empty before enabling and keep the weapon there while active. Unequip and disable before leaving. Off clears slot 2 and restores Handgun 14 with 10 rounds. Do not enable with the corresponding team weapon option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "808034BEBE",
+          "on": "0404",
+          "off": "0101"
+        },
+        {
+          "off": "00",
+          "on": "03",
+          "offset": "807FFC597E"
+        },
+        {
+          "off": "0A",
+          "on": "07",
+          "offset": "807FFC599C"
+        },
+        {
+          "off": "24",
+          "on": "24",
+          "offset": "807FFC59A3"
+        },
+        {
+          "off": "00",
+          "on": "0E",
+          "offset": "80800A68B5"
+        }
+      ]
+    },
+    {
+      "name": "03. The Hive - Team Submachine Gun x3",
+      "description": "Very Hard only. Use once with slot 2 empty for all three. Do not combine with either single The Hive weapon. Only disable when all three guns are unequipped and back in slot 2; OFF clears those slots.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "807FFC56AE",
+          "on": "0A",
+          "off": "00"
+        },
+        {
+          "offset": "807FFC56CC",
+          "on": "1E",
+          "off": "0A"
+        },
+        {
+          "offset": "807FFC56D3",
+          "on": "26",
+          "off": "24"
+        },
+        {
+          "offset": "807FFC597E",
+          "on": "0A",
+          "off": "00"
+        },
+        {
+          "offset": "807FFC599C",
+          "on": "1E",
+          "off": "0A"
+        },
+        {
+          "offset": "807FFC59A3",
+          "on": "26",
+          "off": "24"
+        },
+        {
+          "offset": "807FFC6176",
+          "on": "0A",
+          "off": "08"
+        },
+        {
+          "offset": "807FFC6194",
+          "on": "1E",
+          "off": "0C"
+        },
+        {
+          "offset": "807FFC619B",
+          "on": "26",
+          "off": "25"
+        },
+        {
+          "offset": "80800A68B5",
+          "on": "02",
+          "off": "00"
+        },
+        {
+          "offset": "80800A7995",
+          "on": "0E",
+          "off": "00"
+        },
+        {
+          "offset": "80800A8A75",
+          "on": "30",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "04. Hellfire - Magnum Revolver",
+      "description": "Very Hard only. Normal Magnum Revolver. Enable once with slot 3 empty, before anyone picks up the original 15-round Handgun. Do not combine with Team Magnum. Return the weapon to slot 3 and unequip before disabling; OFF clears slot 3 and restores the Handgun.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "807FFC597E",
+          "on": "0400",
+          "off": "0000"
+        },
+        {
+          "offset": "807FFC599C",
+          "on": "06",
+          "off": "0F"
+        },
+        {
+          "offset": "807FFC59A3",
+          "on": "25",
+          "off": "24"
+        },
+        {
+          "offset": "80800A68B6",
+          "on": "0E",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "04. Hellfire - Team Magnum Revolver x3",
+      "description": "Very Hard only. Normal Magnum Revolver. Use once at the start before original weapons are picked up; slot 2 empty for all three. Do not combine with single Magnum. Only disable when all are unequipped and returned to slot 2; OFF clears those slots.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "807FFC597E",
+          "on": "04",
+          "off": "00"
+        },
+        {
+          "offset": "807FFC599C",
+          "on": "06",
+          "off": "0F"
+        },
+        {
+          "offset": "807FFC59A3",
+          "on": "25",
+          "off": "24"
+        },
+        {
+          "offset": "807FFC5D7A",
+          "on": "04",
+          "off": "0B"
+        },
+        {
+          "offset": "807FFC5D98",
+          "on": "06",
+          "off": "01"
+        },
+        {
+          "offset": "807FFC5D9F",
+          "on": "25",
+          "off": "26"
+        },
+        {
+          "offset": "807FFC5F5A",
+          "on": "04",
+          "off": "0B"
+        },
+        {
+          "offset": "807FFC5F78",
+          "on": "06",
+          "off": "01"
+        },
+        {
+          "offset": "807FFC5F7F",
+          "on": "25",
+          "off": "26"
+        },
+        {
+          "offset": "80800A68B5",
+          "on": "0E",
+          "off": "00"
+        },
+        {
+          "offset": "80800A7995",
+          "on": "1F",
+          "off": "00"
+        },
+        {
+          "offset": "80800A8A75",
+          "on": "27",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "05. Decisions, Decisions - Rocket Launcher",
+      "description": "Decisions, Decisions - Very Hard only. Empty slot 3 required. Disable before leaving. Off clears slot 3. Do not enable with the corresponding team weapon option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "80800A68B6",
+          "on": "36",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "05. Decisions, Decisions - Team Rocket Launcher x3",
+      "description": "Very Hard only. Use once with slot 3 empty for all three before original weapons are picked up. Can be used with Team Magnum; do not combine with single Rocket Launcher. Only disable when all are unequipped and back in slot 3; OFF clears those slots.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "807FFC62DE",
+          "on": "14",
+          "off": "14"
+        },
+        {
+          "offset": "807FFC62FC",
+          "on": "01",
+          "off": "01"
+        },
+        {
+          "offset": "807FFC6303",
+          "on": "26",
+          "off": "26"
+        },
+        {
+          "offset": "807FFC6752",
+          "on": "14",
+          "off": "00"
+        },
+        {
+          "offset": "807FFC6770",
+          "on": "01",
+          "off": "00"
+        },
+        {
+          "offset": "807FFC6777",
+          "on": "26",
+          "off": "24"
+        },
+        {
+          "offset": "807FFC696E",
+          "on": "14",
+          "off": "17"
+        },
+        {
+          "offset": "807FFC698C",
+          "on": "01",
+          "off": "04"
+        },
+        {
+          "offset": "807FFC6993",
+          "on": "26",
+          "off": "27"
+        },
+        {
+          "offset": "80800A68B6",
+          "on": "36",
+          "off": "00"
+        },
+        {
+          "offset": "80800A7996",
+          "on": "49",
+          "off": "00"
+        },
+        {
+          "offset": "80800A8A76",
+          "on": "52",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "05. Decisions, Decisions - Magnum Revolver",
+      "description": "Very Hard only. Empty slot 4 required. Re-equip after enabling. Invisible in hand. Changes shared Handgun settings. Keep in slot 4. Unequip and disable before leaving. Off clears slot 4 and restores the original Handgun. Do not enable with the corresponding team weapon option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "808034BEBE",
+          "on": "0404",
+          "off": "0101"
+        },
+        {
+          "offset": "807FFC61EE",
+          "on": "04",
+          "off": "00"
+        },
+        {
+          "offset": "80800A68B7",
+          "on": "32",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "05. Decisions, Decisions - Team Magnum Revolver x3",
+      "description": "Very Hard only. Use once with slot 2 empty on all three. Tested powerful shots; the gun is invisible in hand. Changes shared standard Handgun settings. Compatible with Team Rocket Launcher. Do not combine with single Magnum. Only disable with all three unequipped and back in slot 2; OFF clears those slots.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "807FFC61EE",
+          "on": "04",
+          "off": "00"
+        },
+        {
+          "offset": "807FFC620C",
+          "on": "06",
+          "off": "0F"
+        },
+        {
+          "offset": "807FFC6213",
+          "on": "24",
+          "off": "24"
+        },
+        {
+          "offset": "807FFC6482",
+          "on": "04",
+          "off": "00"
+        },
+        {
+          "offset": "807FFC64A0",
+          "on": "06",
+          "off": "0F"
+        },
+        {
+          "offset": "807FFC64A7",
+          "on": "24",
+          "off": "24"
+        },
+        {
+          "offset": "807FFC6E5A",
+          "on": "04",
+          "off": "00"
+        },
+        {
+          "offset": "807FFC6E78",
+          "on": "06",
+          "off": "01"
+        },
+        {
+          "offset": "807FFC6E7F",
+          "on": "24",
+          "off": "24"
+        },
+        {
+          "offset": "808034BEBE",
+          "on": "04",
+          "off": "01"
+        },
+        {
+          "offset": "808034BEBF",
+          "on": "04",
+          "off": "01"
+        },
+        {
+          "offset": "80800A68B5",
+          "on": "32",
+          "off": "00"
+        },
+        {
+          "offset": "80800A7995",
+          "on": "3D",
+          "off": "00"
+        },
+        {
+          "offset": "80800A8A75",
+          "on": "67",
+          "off": "00"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Hassan-605"
+  ]
+}
