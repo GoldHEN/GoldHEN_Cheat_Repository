@@ -1852,6 +1852,7 @@ CUSA18581_01.18.json=Elden Ring - Shadow of the Erdtree
 CUSA07439_01.03.json=DARK SOULS™ III: The Fire Fades™ Edition
 CUSA11485_01.05.json=Fade to Silence
 CUSA05935_01.00_harry2.elf.json=Harry Potter Years 5-7
+CUSA05725_04.06.json=The Witcher 3: Wild Hunt
 SLPM66405_01.00.json=Radirgy Precious (Japan)
 CUSA13094_01.00.json=Wolfenstein: Youngblood
 CUSA05904_01.12.json=Far Cry® 5
