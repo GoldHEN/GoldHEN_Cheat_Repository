@@ -1,0 +1,1253 @@
+{
+  "name": "Broforce",
+  "id": "CUSA03887",
+  "version": "01.07",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Infinite Lives",
+      "type": "checkbox",
+      "description": "Prevents losing lives and keeps life count at 9.",
+      "memory": [
+        {
+          "offset": "80420650",
+          "on": "C3",
+          "off": "55"
+        },
+        {
+          "offset": "8041B860",
+          "on": "B809000000C3",
+          "off": "554889E54156"
+        },
+        {
+          "offset": "8015F9D0",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        },
+        {
+          "offset": "801589D0",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Invincibility / God Mode (Bros Only)",
+      "type": "checkbox",
+      "description": "Blocks BroBase.Damage and forces player invulnerability (enemies still take damage).",
+      "memory": [
+        {
+          "offset": "8031DB80",
+          "on": "C3",
+          "off": "55"
+        },
+        {
+          "offset": "80420F40",
+          "on": "B801000000C3",
+          "off": "554889E54156"
+        },
+        {
+          "offset": "8015F3F0",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Never Game Over",
+      "type": "checkbox",
+      "description": "Forces AreAllHerosDead and IsAnyHeroDead to return false.",
+      "memory": [
+        {
+          "offset": "801670E0",
+          "on": "31C0C3",
+          "off": "554889"
+        },
+        {
+          "offset": "8016DB40",
+          "on": "31C0C3",
+          "off": "554889"
+        }
+      ]
+    },
+    {
+      "name": "Quicksand Immunity",
+      "type": "checkbox",
+      "description": "Prevents death from quicksand.",
+      "memory": [
+        {
+          "offset": "7FF3F4F0",
+          "on": "C3",
+          "off": "55"
+        }
+      ]
+    },
+    {
+      "name": "Auto-Revive Always Active",
+      "type": "checkbox",
+      "description": "Forces get_WillReviveAlready to return true.",
+      "memory": [
+        {
+          "offset": "7FF23FA0",
+          "on": "B801000000C3",
+          "off": "31C0C3909090"
+        }
+      ]
+    },
+    {
+      "name": "Always Can Spawn / Rescue",
+      "type": "checkbox",
+      "description": "Forces HeroController.CanSpawn and MayIRescueThisBro to return true.",
+      "memory": [
+        {
+          "offset": "80173130",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        },
+        {
+          "offset": "80158D40",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Specials (99)",
+      "type": "checkbox",
+      "description": "Prevents special ammo consumption and keeps special count at 99.",
+      "memory": [
+        {
+          "offset": "80163F30",
+          "on": "C3",
+          "off": "55"
+        },
+        {
+          "offset": "80315EB0",
+          "on": "B863000000C3",
+          "off": "554889E54156"
+        },
+        {
+          "offset": "80315F20",
+          "on": "C3",
+          "off": "31"
+        },
+        {
+          "offset": "8031B720",
+          "on": "C3",
+          "off": "55"
+        }
+      ]
+    },
+    {
+      "name": "Always Allow Ammo Pickup",
+      "type": "checkbox",
+      "description": "Forces IsAmmoFull to return false.",
+      "memory": [
+        {
+          "offset": "7FF26120",
+          "on": "31C0C3",
+          "off": "554889"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Jump / Air Jump",
+      "type": "checkbox",
+      "description": "Forces CanJumpOffGround to return true.",
+      "memory": [
+        {
+          "offset": "7FF3F690",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Enable Native CheatsEnabled",
+      "type": "checkbox",
+      "description": "Forces GameModeController.get_CheatsEnabled to return true.",
+      "memory": [
+        {
+          "offset": "802E99B0",
+          "on": "B801000000C3",
+          "off": "554889E55350"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Bros in Campaign (0 Rescues)",
+      "type": "checkbox",
+      "description": "Sets rescues needed for next unlock to 0 and marks all Bros available.",
+      "memory": [
+        {
+          "offset": "80271AB0",
+          "on": "31C0C3",
+          "off": "554889"
+        },
+        {
+          "offset": "802736B0",
+          "on": "B801000000C3",
+          "off": "554889E54156"
+        },
+        {
+          "offset": "80272230",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Disable Hardcore Mode",
+      "type": "checkbox",
+      "description": "Forces GameModeController.get_IsHardcoreMode to return false.",
+      "memory": [
+        {
+          "offset": "802E3030",
+          "on": "31C0C3",
+          "off": "554889"
+        }
+      ]
+    },
+    {
+      "name": "Deathmatch 99 Lives",
+      "type": "checkbox",
+      "description": "Sets Deathmatch lives to 99.",
+      "memory": [
+        {
+          "offset": "802E2E60",
+          "on": "B863000000C3",
+          "off": "554889E531FF"
+        }
+      ]
+    },
+    {
+      "name": "Level Skip Vote Always Active",
+      "type": "checkbox",
+      "description": "Forces HasEveryBodyVotedToSkip to return true.",
+      "memory": [
+        {
+          "offset": "802E3750",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Super Speed (2x)",
+      "type": "checkbox",
+      "description": "Doubles Bro movement speed (BroBase.get_GetSpeed).",
+      "memory": [
+        {
+          "offset": "8031D2DD",
+          "on": "C5FA58C0",
+          "off": "C5FA59C1"
+        }
+      ]
+    },
+    {
+      "name": "Super Jump (2x)",
+      "type": "checkbox",
+      "description": "Doubles jump force (get_jumpForce).",
+      "memory": [
+        {
+          "offset": "7FF25F08",
+          "on": "C5FA58C0C3",
+          "off": "C390909090"
+        }
+      ]
+    },
+    {
+      "name": "Stealth Mode (Blind Enemies)",
+      "type": "checkbox",
+      "description": "Enemies cannot see players or enter alert state.",
+      "memory": [
+        {
+          "offset": "8015DA10",
+          "on": "31C0C3",
+          "off": "554889"
+        },
+        {
+          "offset": "8015DAD0",
+          "on": "31C0C3",
+          "off": "554889"
+        },
+        {
+          "offset": "8015E4E0",
+          "on": "31C0C3",
+          "off": "554889"
+        },
+        {
+          "offset": "8015EAF0",
+          "on": "31C0C3",
+          "off": "554889"
+        },
+        {
+          "offset": "8031DCA0",
+          "on": "C3",
+          "off": "55"
+        },
+        {
+          "offset": "8022A500",
+          "on": "C3",
+          "off": "55"
+        },
+        {
+          "offset": "8022A5E0",
+          "on": "C3",
+          "off": "55"
+        }
+      ]
+    },
+    {
+      "name": "Auto-Bot (AI Plays For You)",
+      "type": "checkbox",
+      "description": "Forces Player.get_UsingBotBrain = true.",
+      "memory": [
+        {
+          "offset": "8041B590",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Unlock 1 Bro Per Rescue",
+      "type": "checkbox",
+      "description": "Forces WorldMapController.GetBroUnlockFrequency = 1.",
+      "memory": [
+        {
+          "offset": "80618A70",
+          "on": "B801000000C3",
+          "off": "8D4601C39090"
+        }
+      ]
+    },
+    {
+      "name": "Enemies Never Catch Friendly Bullets",
+      "type": "checkbox",
+      "description": "Forces Mook.CatchFriendlyBullets = false.",
+      "memory": [
+        {
+          "offset": "80230860",
+          "on": "31C0C3",
+          "off": "8A873D"
+        }
+      ]
+    },
+    {
+      "name": "Instant Level Finish",
+      "type": "checkbox",
+      "description": "Enable to complete the current level immediately (disable afterward).",
+      "memory": [
+        {
+          "offset": "802E3290",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        },
+        {
+          "offset": "802E3370",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Enemies Never Shoot",
+      "type": "checkbox",
+      "description": "Blocks Mook.FireWeapon to disarm regular enemies.",
+      "memory": [
+        {
+          "offset": "80227C60",
+          "on": "C3",
+          "off": "55"
+        }
+      ]
+    },
+    {
+      "name": "All Enemies Stunned",
+      "type": "checkbox",
+      "description": "Forces Mook.get_IsStunned = true.",
+      "memory": [
+        {
+          "offset": "80225C10",
+          "on": "B801000000C3",
+          "off": "C5FA10877402"
+        }
+      ]
+    },
+    {
+      "name": "Freeze Immunity",
+      "type": "checkbox",
+      "description": "Forces BroBase.CanFreeze = false.",
+      "memory": [
+        {
+          "offset": "803142A0",
+          "on": "31C0C3",
+          "off": "B001C3"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Bros & Flex Powers (Save Progress)",
+      "type": "checkbox",
+      "description": "Forces PlayerProgress.IsHeroUnlocked and IsPickupUnlocked to return true.",
+      "memory": [
+        {
+          "offset": "804B0990",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        },
+        {
+          "offset": "804B2210",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        },
+        {
+          "offset": "804B2390",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Levels (Progress 99)",
+      "type": "checkbox",
+      "description": "Forces PlayerProgress.GetMaxFinishedLevel = 99.",
+      "memory": [
+        {
+          "offset": "804AF550",
+          "on": "B863000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "No Screen Shake",
+      "type": "checkbox",
+      "description": "Disables SortOfFollow.Shake camera shake on explosions.",
+      "memory": [
+        {
+          "offset": "801F76D0",
+          "on": "C3",
+          "off": "55"
+        },
+        {
+          "offset": "801FB0E0",
+          "on": "C3",
+          "off": "55"
+        },
+        {
+          "offset": "801FB260",
+          "on": "C3",
+          "off": "55"
+        },
+        {
+          "offset": "801FB420",
+          "on": "C3",
+          "off": "55"
+        }
+      ]
+    },
+    {
+      "name": "Disable Mook Door Reinforcements",
+      "type": "checkbox",
+      "description": "Blocks MookDoor.SpawnMook.",
+      "memory": [
+        {
+          "offset": "8068D150",
+          "on": "C3",
+          "off": "55"
+        }
+      ]
+    },
+    {
+      "name": "Checkpoints Never Blocked",
+      "type": "checkbox",
+      "description": "Forces CheckPoint.IsBlockedByUnit = false.",
+      "memory": [
+        {
+          "offset": "80331ED0",
+          "on": "31C0C3",
+          "off": "554889"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Air Dash",
+      "type": "checkbox",
+      "description": "Forces CanAirDash to return true.",
+      "memory": [
+        {
+          "offset": "7FF3DF00",
+          "on": "B801000000C3",
+          "off": "554889E54156"
+        },
+        {
+          "offset": "80188D60",
+          "on": "B801000000C3",
+          "off": "83FE03750CBE"
+        }
+      ]
+    },
+    {
+      "name": "Auto-Skip Cutscenes & Intros",
+      "type": "checkbox",
+      "description": "Skips intros and skippable cutscenes automatically.",
+      "memory": [
+        {
+          "offset": "805440C0",
+          "on": "B801000000C3",
+          "off": "554889E55350"
+        },
+        {
+          "offset": "80187650",
+          "on": "B801000000C3",
+          "off": "554889E55350"
+        },
+        {
+          "offset": "801F2AA0",
+          "on": "B801000000C3",
+          "off": "31FF31F6E907"
+        }
+      ]
+    },
+    {
+      "name": "Max Brotality Level (10)",
+      "type": "checkbox",
+      "description": "Forces GetBrotalityLevel and CalculateBrotalityLevel = 10.",
+      "memory": [
+        {
+          "offset": "80546D40",
+          "on": "B80A000000C3",
+          "off": "554889E55350"
+        },
+        {
+          "offset": "805498A0",
+          "on": "B80A000000C3",
+          "off": "554889E55350"
+        }
+      ]
+    },
+    {
+      "name": "Parachute Always Active (Slow Fall)",
+      "type": "checkbox",
+      "description": "Forces TestVanDammeAnim.get_IsParachuteActive = true.",
+      "memory": [
+        {
+          "offset": "7FF24EE0",
+          "on": "B801000000C3",
+          "off": "8A8760030000"
+        }
+      ]
+    },
+    {
+      "name": "Wall & Ceiling Climb (Any Bro)",
+      "type": "checkbox",
+      "description": "Forces get_WallClimbing and CanCheckClimbAlongCeiling = true.",
+      "memory": [
+        {
+          "offset": "7FF344D0",
+          "on": "B801000000C3",
+          "off": "8A8718070000"
+        },
+        {
+          "offset": "7FF4E320",
+          "on": "B801000000C3",
+          "off": "554889E54156"
+        }
+      ]
+    },
+    {
+      "name": "No Melee Cooldown (Rapid Melee)",
+      "type": "checkbox",
+      "description": "Forces BroBase.CanStartNewMelee and CanStartMeleeFollowUp = true.",
+      "memory": [
+        {
+          "offset": "8031A130",
+          "on": "B801000000C3",
+          "off": "80BF89040000"
+        },
+        {
+          "offset": "8031A110",
+          "on": "B801000000C3",
+          "off": "554889E531F6"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: Rambro",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return Rambro (1). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: Brommando",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return Brommando (2). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B802000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: BaBroracus",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return BaBroracus (3). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B803000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: BrodellWalker",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return BrodellWalker (4). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B804000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: Blade",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return Blade (5). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B805000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: McBrover",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return McBrover (6). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B806000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: Brononymous",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return Brononymous (7). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B807000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: Brobocop",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return Brobocop (8). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B808000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: BroDredd",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return BroDredd (9). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B809000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: BroHard",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return BroHard (10). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B80A000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: MadMaxBrotansky",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return MadMaxBrotansky (11). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B80B000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: SnakeBroSkin",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return SnakeBroSkin (12). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B80C000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: Brominator",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return Brominator (13). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B80D000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: IndianaBrones",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return IndianaBrones (14). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B80E000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: AshBrolliams",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return AshBrolliams (15). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B80F000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: Nebro",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return Nebro (16). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B810000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: BoondockBros",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return BoondockBros (17). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B811000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: Brochete",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return Brochete (18). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B812000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: BronanTheBrobarian",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return BronanTheBrobarian (19). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B813000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: EllenRipbro",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return EllenRipbro (20). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B814000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: CherryBroling",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return CherryBroling (21). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B815000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: TimeBroVanDamme",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return TimeBroVanDamme (22). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B816000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: ColJamesBroddock",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return ColJamesBroddock (23). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B817000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: BroniversalSoldier",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return BroniversalSoldier (24). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B818000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: BroneyRoss",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return BroneyRoss (25). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B819000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: LeeBroxmas",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return LeeBroxmas (26). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B81A000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: BronnarJensen",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return BronnarJensen (27). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B81B000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: HaleTheBro",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return HaleTheBro (28). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B81C000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: TrentBroser",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return TrentBroser (29). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B81D000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: Broc",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return Broc (30). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B81E000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: TollBroad",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return TollBroad (31). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B81F000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: TheBrode",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return TheBrode (32). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B820000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: BroMax",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return BroMax (33). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B821000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: DoubleBroSeven",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return DoubleBroSeven (34). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B822000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: Predabro",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return Predabro (35). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B823000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: TheBrofessional",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return TheBrofessional (36). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B824000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: BrondleFly",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return BrondleFly (37). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B825000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: BroveHeart",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return BroveHeart (38). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B826000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: TheBrocketeer",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return TheBrocketeer (39). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B827000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: TankBro",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return TankBro (40). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B828000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: Broden",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return Broden (41). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B829000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: TheBrolander",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return TheBrolander (42). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B82A000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: BroLee",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return BroLee (43). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B82B000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: DirtyHarry",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return DirtyHarry (44). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B82C000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: CaseyBroback",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return CaseyBroback (45). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B82D000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: Xebro",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return Xebro (46). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B82E000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: ScorpionBro",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return ScorpionBro (47). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B82F000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: Broffy",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return Broffy (48). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B830000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: Desperabro",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return Desperabro (49). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B831000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: BroGummer",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return BroGummer (50). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B832000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: ChevBrolios",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return ChevBrolios (51). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B833000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: DemolitionBro",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return DemolitionBro (52). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B834000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: Final (Special)",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return Final (53). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B835000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: SuicideBro (Secret)",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return SuicideBro (54). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B836000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: Random",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return Random (55). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B837000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Force Bro: TankBroTank (Secret)",
+      "type": "checkbox",
+      "description": "Forces HeroController.GetHeroType to return TankBroTank (56). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B838000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "faahiero"
+  ]
+}
